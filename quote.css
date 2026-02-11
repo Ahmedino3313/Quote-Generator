@@ -1,0 +1,107 @@
+body {
+    background: linear-gradient(to right, #6a0dad, #b57edc);
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* SPLASH SCREEN  */
+#splash {
+    position: fixed;
+    inset: 0;
+    background: #cfabe9;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    z-index: 10;
+}
+
+/* Phone */
+.phone {
+    width: 360px;
+    height: 640px;
+    background: white;
+    border-radius: 30px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    display: none;
+    flex-direction: column;
+}
+
+/* STATUS BAR  */
+
+.status-bar {
+    height: 40px;
+    padding: 0 15px;
+    background: #f2f2f2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+/* APP Body */
+
+.container {
+    flex: 1;
+    text-align: center;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* TItle  */
+
+h1 {color: #6a0dad;
+    margin-bottom: 25px;
+}
+
+/* QUOTE  */
+
+#quote {
+    font-size: 20px;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+button {
+    background: #b57edc;
+    color: white;
+    border: none;
+    padding: 14px;
+    margin: 10px 0;
+    font-size: 16px;
+    border-radius: 10px;
+    width: 100%;
+    cursor: pointer;
+    transition: background 0.3s ;
+}
+
+button:hover {
+    background: #6a0dad;
+}
+
+/* BOTTOM NAV  */
+
+.nav-bar {
+    height: 50px;
+    background: #f2f2f2;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 22px;
+}
+
+/* FADE EFFECT  */
+.fade {
+    opacity: 1;
+    transition: opacity 0.5s;
+}
+
+.fade-out {
+    opacity: 0;
+}
